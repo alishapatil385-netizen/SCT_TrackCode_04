@@ -72,13 +72,6 @@ Studied the relationship between marketing spend and generated revenue.
 - Reduce funnel drop-offs through campaign optimization.
 - Focus on ROI-driven marketing decisions.
 
-## 📷 Project Screenshots
-Add screenshots of:
-1. Revenue by Channel
-2. ROI by Channel
-3. Funnel Drop-off
-4. Spend vs Revenue
-
 ## 🚀 Outcome
 This project demonstrates practical skills in:
 - Data Cleaning
